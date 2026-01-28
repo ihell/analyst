@@ -1,0 +1,21 @@
+# Core Data Analysis
+pandas==2.2.0
+numpy==1.26.4
+
+# Data Visualization
+matplotlib==3.8.2
+seaborn==0.13.2
+
+# Financial Data & Analysis
+yfinance==0.2.36
+mplfinance==0.12.10b0
+
+# Technical Analysis
+ta==0.11.0
+
+# Jupyter untuk notebook
+jupyter==1.0.0
+ipython==8.22.2
+
+# Utilities
+python-dotenv==1.0.1
