@@ -19,7 +19,7 @@ class StockAnalyzer:
         
         # Pastikan ada kolom Close
         if 'Close' not in df.columns:
-            raise ValueError("DataFrame must have 'Close' column")
+            raise ValueError(f"DataFrame must have 'Close' column. Available: {df.columns.tolist()}")
         
         # Daily returns
         df['Daily_Return'] = df['Close'].pct_change() * 100
@@ -169,6 +169,14 @@ class StockAnalyzer:
     def analyze_stock(self, df: pd.DataFrame, ticker: str) -> pd.DataFrame:
         """Analisis komprehensif satu saham"""
         print(f"  🔍 Analyzing {ticker}...")
+        
+        # Handle MultiIndex columns from yfinance
+        if isinstance(df.columns, pd.MultiIndex):
+            # Flatten: take first level (OHLCV names)
+            df.columns = df.columns.get_level_values(0)
+        
+        # Standardize column names to title case
+        df.columns = [col.strip().title() for col in df.columns]
         
         # 1. Calculate returns
         df = self.calculate_returns(df)

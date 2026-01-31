@@ -1,6 +1,3 @@
-"""
-Main script untuk menjalankan analisis saham
-"""
 import sys
 import os
 from datetime import datetime
