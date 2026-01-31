@@ -2,7 +2,7 @@
 Configuration for Stock Analysis Project
 """
 import os
-from datetime import datetime
+from datetime import datetime, timedelta
 
 # ===== STOCK CONFIGURATION =====
 TICKERS = [
@@ -15,7 +15,7 @@ TICKERS = [
 
 # Analysis period (last 1 year by default)
 END_DATE = datetime.now().strftime("%Y-%m-%d")
-START_DATE = (datetime.now() - pd.Timedelta(days=365)).strftime("%Y-%m-%d")
+START_DATE = (datetime.now() - timedelta(days=365)).strftime("%Y-%m-%d")
 
 # Data interval
 INTERVAL = "1d"  # 1d, 1wk, 1mo
