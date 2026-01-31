@@ -1,0 +1,79 @@
+============================================================
+STOCK ANALYSIS REPORT
+============================================================
+
+Report generated: 2026-01-31 20:01:26
+Number of stocks analyzed: 5
+
+EXECUTIVE SUMMARY
+----------------------------------------
+Best Performer: TSLA (68.03%)
+Worst Performer: MSFT (14.55%)
+
+Average Return: 40.89%
+
+
+DETAILED ANALYSIS
+----------------------------------------
+
+AAPL:
+  Total Return: 35.85%
+  Sharpe Ratio: 1.486
+  Max Drawdown: -15.46%
+  Win Rate: 56.8%
+  Volatility: 1.41%
+  Trading Days: 251
+
+MSFT:
+  Total Return: 14.55%
+  Sharpe Ratio: 0.784
+  Max Drawdown: -15.49%
+  Win Rate: 54.0%
+  Volatility: 1.26%
+  Trading Days: 251
+
+GOOGL:
+  Total Return: 38.41%
+  Sharpe Ratio: 1.304
+  Max Drawdown: -22.24%
+  Win Rate: 59.6%
+  Volatility: 1.77%
+  Trading Days: 251
+
+AMZN:
+  Total Return: 47.60%
+  Sharpe Ratio: 1.534
+  Max Drawdown: -19.49%
+  Win Rate: 53.2%
+  Volatility: 1.77%
+  Trading Days: 251
+
+TSLA:
+  Total Return: 68.03%
+  Sharpe Ratio: 1.132
+  Max Drawdown: -40.92%
+  Win Rate: 50.8%
+  Volatility: 4.01%
+  Trading Days: 251
+
+
+RECOMMENDATIONS
+----------------------------------------
+
+Top 3 by Risk-Adjusted Return (Sharpe Ratio):
+  AMZN: 1.534
+  AAPL: 1.486
+  GOOGL: 1.304
+
+Top 3 by Total Return:
+  TSLA: 68.03%
+  AMZN: 47.60%
+  GOOGL: 38.41%
+
+
+RISK WARNING
+----------------------------------------
+• Past performance doesn't guarantee future results
+• Stock investments carry risks
+• Diversify your portfolio
+• Consult with financial advisor if needed
